@@ -1,0 +1,33 @@
+<view class="container">
+  <view class="tabs">
+    <view class="tab-item {{currentTab === '' ? 'active' : ''}}" bindtap="switchTab" data-status="">全部</view>
+    <view class="tab-item {{currentTab === 0 ? 'active' : ''}}" bindtap="switchTab" data-status="0">待支付</view>
+    <view class="tab-item {{currentTab === 1 ? 'active' : ''}}" bindtap="switchTab" data-status="1">已支付</view>
+    <view class="tab-item {{currentTab === 3 ? 'active' : ''}}" bindtap="switchTab" data-status="3">已完成</view>
+  </view>
+
+  <view class="order-list" wx:if="{{orders.length > 0}}">
+    <view class="order-item" wx:for="{{orders}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}">
+      <view class="order-header">
+        <text class="order-no">{{item.order_no}}</text>
+        <text class="order-status" style="color: {{item.statusColor}}">{{item.statusText}}</text>
+      </view>
+      <view class="order-dishes">
+        <text wx:for="{{item.items}}" wx:for-item="dish" wx:key="id">{{dish.dish_name}} x{{dish.quantity}} </text>
+      </view>
+      <view class="order-footer">
+        <text class="order-time">{{item.created_at}}</text>
+        <text class="order-total price">{{item.total_price}}</text>
+      </view>
+      <view class="order-actions" wx:if="{{item.status === 0}}">
+        <view class="btn-cancel" catchtap="cancelOrder" data-id="{{item.id}}">取消</view>
+        <view class="btn-pay" catchtap="payOrder" data-id="{{item.id}}">支付</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:else>
+    <view class="empty-icon">📋</view>
+    <view class="empty-text">暂无订单</view>
+  </view>
+</view>

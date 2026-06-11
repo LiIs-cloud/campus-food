@@ -1,0 +1,90 @@
+.tabs {
+  display: flex;
+  background-color: #fff;
+  padding: 20rpx 0;
+  margin-bottom: 20rpx;
+  border-radius: 10rpx;
+}
+
+.tab-item {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #666;
+  padding: 10rpx 0;
+}
+
+.tab-item.active {
+  color: #FF6B00;
+  font-weight: bold;
+  border-bottom: 4rpx solid #FF6B00;
+}
+
+.order-item {
+  background-color: #fff;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+  padding: 20rpx;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 15rpx;
+  border-bottom: 1rpx solid #eee;
+}
+
+.order-no {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.order-status {
+  font-size: 26rpx;
+  font-weight: bold;
+}
+
+.order-dishes {
+  padding: 15rpx 0;
+  font-size: 26rpx;
+  color: #666;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15rpx;
+  border-top: 1rpx solid #eee;
+}
+
+.order-time {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.order-total {
+  font-size: 30rpx;
+}
+
+.order-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 15rpx;
+  gap: 20rpx;
+}
+
+.btn-cancel, .btn-pay {
+  padding: 10rpx 30rpx;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+}
+
+.btn-cancel {
+  border: 1rpx solid #999;
+  color: #999;
+}
+
+.btn-pay {
+  background-color: #FF6B00;
+  color: #fff;
+}

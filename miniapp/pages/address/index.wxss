@@ -1,0 +1,76 @@
+.address-list {
+  padding-bottom: 120rpx;
+}
+
+.address-item {
+  background-color: #fff;
+  margin-bottom: 20rpx;
+  border-radius: 10rpx;
+  overflow: hidden;
+}
+
+.address-content {
+  padding: 20rpx;
+}
+
+.address-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+
+.address-name {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-right: 20rpx;
+}
+
+.address-phone {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.default-tag {
+  margin-left: 20rpx;
+  padding: 4rpx 12rpx;
+  background-color: #FF6B00;
+  color: #fff;
+  font-size: 22rpx;
+  border-radius: 4rpx;
+}
+
+.address-detail {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.address-actions {
+  display: flex;
+  border-top: 1rpx solid #eee;
+  padding: 15rpx 20rpx;
+  gap: 30rpx;
+}
+
+.action-item {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.action-item.delete {
+  color: #ff4d4f;
+}
+
+.add-btn {
+  position: fixed;
+  bottom: 20rpx;
+  left: 20rpx;
+  right: 20rpx;
+  height: 90rpx;
+  background-color: #FF6B00;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 45rpx;
+  font-size: 32rpx;
+}

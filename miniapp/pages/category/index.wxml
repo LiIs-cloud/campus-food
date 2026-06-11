@@ -1,0 +1,35 @@
+<view class="menu-container">
+  <scroll-view class="category-list" scroll-y>
+    <view class="category-item {{currentCategory === index ? 'active' : ''}}"
+          wx:for="{{categories}}" wx:key="id"
+          bindtap="switchCategory" data-index="{{index}}">
+      {{item.name}}
+    </view>
+  </scroll-view>
+
+  <scroll-view class="dish-list" scroll-y>
+    <view class="dish-item" wx:for="{{dishes}}" wx:key="id">
+      <view class="dish-image">{{item.name[0]}}</view>
+      <view class="dish-info">
+        <view class="dish-name">{{item.name}}</view>
+        <view class="dish-desc">{{item.description}}</view>
+        <view class="dish-bottom">
+          <view class="dish-price price">{{item.price}}</view>
+          <view class="dish-action">
+            <view class="btn-minus" wx:if="{{item.count > 0}}" bindtap="minusDish" data-id="{{item.id}}">-</view>
+            <text class="dish-count" wx:if="{{item.count > 0}}">{{item.count}}</text>
+            <view class="btn-plus" bindtap="addDish" data-id="{{item.id}}">+</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>
+
+<view class="cart-bar" wx:if="{{totalCount > 0}}">
+  <view class="cart-info">
+    <text>🛒 {{totalCount}}件</text>
+    <text class="price">{{totalPrice}}</text>
+  </view>
+  <view class="cart-btn" bindtap="goToCart">去结算</view>
+</view>

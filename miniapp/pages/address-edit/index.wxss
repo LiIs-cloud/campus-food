@@ -1,0 +1,44 @@
+.form {
+  background-color: #fff;
+  border-radius: 10rpx;
+  padding: 10rpx 20rpx;
+}
+
+.form-item {
+  display: flex;
+  align-items: center;
+  padding: 25rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.form-item:last-child {
+  border-bottom: none;
+}
+
+.form-label {
+  width: 160rpx;
+  font-size: 28rpx;
+}
+
+.form-input {
+  flex: 1;
+  font-size: 28rpx;
+}
+
+.form-textarea {
+  flex: 1;
+  font-size: 28rpx;
+  height: 150rpx;
+}
+
+.save-btn {
+  margin: 40rpx 0;
+  height: 90rpx;
+  background-color: #FF6B00;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 45rpx;
+  font-size: 32rpx;
+}

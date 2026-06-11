@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+server/data/
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# WeChat miniapp
+miniapp/project.config.json
+miniapp/project.private.config.json
+
+# Build
+dist/
+build/
+
+# Temp
+*.tmp
+*.temp

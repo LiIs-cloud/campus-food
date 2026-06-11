@@ -1,0 +1,75 @@
+.search-bar {
+  padding: 20rpx;
+  background-color: #FF6B00;
+}
+
+.search-input {
+  background-color: #fff;
+  border-radius: 40rpx;
+  padding: 15rpx 30rpx;
+  font-size: 28rpx;
+}
+
+.section {
+  background-color: #fff;
+  border-radius: 10rpx;
+  padding: 20rpx;
+  margin-top: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+}
+
+.merchant-item {
+  display: flex;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.merchant-item:last-child {
+  border-bottom: none;
+}
+
+.merchant-logo {
+  width: 100rpx;
+  height: 100rpx;
+  background-color: #FF6B00;
+  color: #fff;
+  border-radius: 10rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  margin-right: 20rpx;
+}
+
+.merchant-info {
+  flex: 1;
+}
+
+.merchant-name {
+  font-size: 30rpx;
+  font-weight: bold;
+}
+
+.merchant-desc {
+  font-size: 24rpx;
+  color: #666;
+  margin-top: 10rpx;
+}
+
+.merchant-status {
+  font-size: 24rpx;
+  margin-top: 10rpx;
+}
+
+.merchant-status.open {
+  color: #07C160;
+}
+
+.merchant-status.closed {
+  color: #999;
+}

@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="search-bar">
+    <input class="search-input" placeholder="搜索商家或菜品" />
+  </view>
+
+  <view class="section">
+    <view class="section-title">附近商家</view>
+    <view class="merchant-list">
+      <view class="merchant-item" wx:for="{{merchants}}" wx:key="id" bindtap="goToMerchant" data-id="{{item.id}}">
+        <view class="merchant-logo">{{item.name[0]}}</view>
+        <view class="merchant-info">
+          <view class="merchant-name">{{item.name}}</view>
+          <view class="merchant-desc">{{item.description}}</view>
+          <view class="merchant-status {{item.status === 1 ? 'open' : 'closed'}}">
+            {{item.status === 1 ? '营业中' : '已休息'}}
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

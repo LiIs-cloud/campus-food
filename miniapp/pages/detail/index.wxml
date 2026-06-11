@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="dish-image">{{dish.name[0]}}</view>
+
+  <view class="dish-info">
+    <view class="dish-name">{{dish.name}}</view>
+    <view class="dish-sales">月售 {{dish.sales}}</view>
+    <view class="dish-price price">{{dish.price}}</view>
+  </view>
+
+  <view class="dish-desc-section" wx:if="{{dish.description}}">
+    <view class="section-title">菜品描述</view>
+    <view class="dish-desc">{{dish.description}}</view>
+  </view>
+
+  <view class="bottom-bar">
+    <view class="cart-entry" bindtap="goToCart">🛒<view class="cart-badge" wx:if="{{cartCount > 0}}">{{cartCount}}</view></view>
+    <view class="add-btn" bindtap="addToCart">加入购物车</view>
+  </view>
+</view>
